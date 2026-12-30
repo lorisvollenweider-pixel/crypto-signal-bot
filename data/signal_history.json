@@ -1,573 +1,5 @@
 [
   {
-    "symbol": "TRX",
-    "kucoin_symbol": "TRX-USDT",
-    "direction": "short",
-    "tier": 2,
-    "price_at_signal": 0.2822,
-    "reasons": [
-      "RSI \u00fcberkauft (72.0)",
-      "Preis \u00fcber oberem Bollinger Band"
-    ],
-    "stop_loss": 0.28486646203882277,
-    "take_profit": 0.27686707592235454,
-    "timestamp": "2026-12-16T07:29:59.136996+00:00",
-    "checked": true,
-    "outcome": "richtig",
-    "change_pct": 1.13,
-    "best_favorable_pct": 1.13
-  },
-  {
-    "symbol": "USDS",
-    "kucoin_symbol": "USDS-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 1.0034,
-    "reasons": [
-      "MACD Bullish Crossover"
-    ],
-    "stop_loss": 0.9960168557208016,
-    "take_profit": 1.018166288558397,
-    "timestamp": "2026-12-16T07:30:00.365792+00:00",
-    "checked": true,
-    "outcome": "neutral",
-    "change_pct": 0.0,
-    "best_favorable_pct": 0.0
-  },
-  {
-    "symbol": "LTC",
-    "kucoin_symbol": "LTC-USDT",
-    "direction": "short",
-    "tier": 2,
-    "price_at_signal": 41.99,
-    "reasons": [
-      "Preis \u00fcber oberem Bollinger Band",
-      "Double-Top-Formation erkannt"
-    ],
-    "stop_loss": 43.71835314894666,
-    "take_profit": 38.53329370210668,
-    "timestamp": "2026-12-16T07:30:00.365805+00:00",
-    "checked": true,
-    "outcome": "richtig",
-    "change_pct": 4.83,
-    "best_favorable_pct": 4.83
-  },
-  {
-    "symbol": "CC",
-    "kucoin_symbol": "CC-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 0.07396,
-    "reasons": [
-      "Double-Bottom-Formation erkannt"
-    ],
-    "stop_loss": 0.07133851277801996,
-    "take_profit": 0.07920297444396006,
-    "timestamp": "2026-12-16T07:30:01.583944+00:00",
-    "checked": true,
-    "outcome": "neutral",
-    "change_pct": 0.0,
-    "best_favorable_pct": 0.0
-  },
-  {
-    "symbol": "XAUT",
-    "kucoin_symbol": "XAUT-USDT",
-    "direction": "short",
-    "tier": 2,
-    "price_at_signal": 3671.99,
-    "reasons": [
-      "Volumen-Spike (2.1x Durchschnitt)",
-      "Double-Top-Formation erkannt"
-    ],
-    "stop_loss": 3708.2889991004663,
-    "take_profit": 3599.3920017990667,
-    "timestamp": "2026-12-16T07:30:01.583957+00:00",
-    "checked": true,
-    "outcome": "richtig",
-    "change_pct": 1.76,
-    "best_favorable_pct": 1.76
-  },
-  {
-    "symbol": "UNI",
-    "kucoin_symbol": "UNI-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 3.8072,
-    "reasons": [
-      "Double-Bottom-Formation erkannt"
-    ],
-    "stop_loss": 3.63927844503727,
-    "take_profit": 4.143043109925459,
-    "timestamp": "2026-12-16T07:30:02.799377+00:00",
-    "checked": true,
-    "outcome": "neutral",
-    "change_pct": 0.88,
-    "best_favorable_pct": 0.88
-  },
-  {
-    "symbol": "U",
-    "kucoin_symbol": "U-USDT",
-    "direction": "short",
-    "tier": 1,
-    "price_at_signal": 1.0005,
-    "reasons": [
-      "MACD Bearish Crossover"
-    ],
-    "stop_loss": 1.0021625715464082,
-    "take_profit": 0.9971748569071835,
-    "timestamp": "2026-12-16T07:30:02.799388+00:00",
-    "checked": true,
-    "outcome": "neutral",
-    "change_pct": 0.04,
-    "best_favorable_pct": 0.04
-  },
-  {
-    "symbol": "QNT",
-    "kucoin_symbol": "QNT-USDT",
-    "direction": "short",
-    "tier": 1,
-    "price_at_signal": 112.55,
-    "reasons": [
-      "Double-Top-Formation erkannt"
-    ],
-    "stop_loss": 118.01742384418488,
-    "take_profit": 101.61515231163024,
-    "timestamp": "2026-12-16T07:30:02.799395+00:00",
-    "checked": true,
-    "outcome": "richtig",
-    "change_pct": 2.53,
-    "best_favorable_pct": 2.53
-  },
-  {
-    "symbol": "PAXG",
-    "kucoin_symbol": "PAXG-USDT",
-    "direction": "short",
-    "tier": 1,
-    "price_at_signal": 3670.99,
-    "reasons": [
-      "Double-Top-Formation erkannt"
-    ],
-    "stop_loss": 3708.825613185622,
-    "take_profit": 3595.3187736287555,
-    "timestamp": "2026-12-16T07:30:02.799401+00:00",
-    "checked": true,
-    "outcome": "richtig",
-    "change_pct": 1.71,
-    "best_favorable_pct": 1.71
-  },
-  {
-    "symbol": "USDD",
-    "kucoin_symbol": "USDD-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 0.999,
-    "reasons": [
-      "MACD Bullish Crossover"
-    ],
-    "stop_loss": 0.9942953731625851,
-    "take_profit": 1.0084092536748297,
-    "timestamp": "2026-12-16T07:30:02.799408+00:00",
-    "checked": true,
-    "outcome": "neutral",
-    "change_pct": 0.0,
-    "best_favorable_pct": 0.0
-  },
-  {
-    "symbol": "ENA",
-    "kucoin_symbol": "ENA-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 0.0963,
-    "reasons": [
-      "Double-Bottom-Formation erkannt"
-    ],
-    "stop_loss": 0.09081784694881692,
-    "take_profit": 0.10726430610236615,
-    "timestamp": "2026-12-16T07:30:02.799414+00:00",
-    "checked": true,
-    "outcome": "richtig",
-    "change_pct": 5.92,
-    "best_favorable_pct": 5.92
-  },
-  {
-    "symbol": "JST",
-    "kucoin_symbol": "JST-USDT",
-    "direction": "short",
-    "tier": 2,
-    "price_at_signal": 0.15832,
-    "reasons": [
-      "Preis \u00fcber oberem Bollinger Band",
-      "Double-Top-Formation erkannt"
-    ],
-    "stop_loss": 0.16139297332231484,
-    "take_profit": 0.1521740533553703,
-    "timestamp": "2026-12-16T07:30:02.799421+00:00",
-    "checked": true,
-    "outcome": "richtig",
-    "change_pct": 1.71,
-    "best_favorable_pct": 1.71
-  },
-  {
-    "symbol": "ALGO",
-    "kucoin_symbol": "ALGO-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 0.0987,
-    "reasons": [
-      "EMA20 kreuzt EMA50 von unten"
-    ],
-    "stop_loss": 0.09319534296714051,
-    "take_profit": 0.10970931406571896,
-    "timestamp": "2026-12-16T07:30:04.015268+00:00",
-    "checked": true,
-    "outcome": "neutral",
-    "change_pct": 0.1,
-    "best_favorable_pct": 0.1
-  },
-  {
-    "symbol": "ETC",
-    "kucoin_symbol": "ETC-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 4.599,
-    "reasons": [
-      "Double-Bottom-Formation erkannt"
-    ],
-    "stop_loss": 4.42085433662106,
-    "take_profit": 4.955291326757879,
-    "timestamp": "2026-12-16T07:30:04.015279+00:00",
-    "checked": true,
-    "outcome": "neutral",
-    "change_pct": 0.0,
-    "best_favorable_pct": 0.0
-  },
-  {
-    "symbol": "ARB",
-    "kucoin_symbol": "ARB-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 0.099,
-    "reasons": [
-      "MACD Bullish Crossover"
-    ],
-    "stop_loss": 0.0943835307410837,
-    "take_profit": 0.10823293851783261,
-    "timestamp": "2026-12-16T07:30:04.015286+00:00",
-    "checked": true,
-    "outcome": "richtig",
-    "change_pct": 1.72,
-    "best_favorable_pct": 1.72
-  },
-  {
-    "symbol": "ATOM",
-    "kucoin_symbol": "ATOM-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 0.9211,
-    "reasons": [
-      "RSI \u00fcberverkauft (29.1)"
-    ],
-    "stop_loss": 0.8911526889648003,
-    "take_profit": 0.9809946220703996,
-    "timestamp": "2026-12-16T07:30:04.015293+00:00",
-    "checked": true,
-    "outcome": "neutral",
-    "change_pct": 0.4,
-    "best_favorable_pct": 0.4
-  },
-  {
-    "symbol": "INJ",
-    "kucoin_symbol": "INJ-USDT",
-    "direction": "short",
-    "tier": 1,
-    "price_at_signal": 4.756,
-    "reasons": [
-      "Double-Top-Formation erkannt"
-    ],
-    "stop_loss": 4.955028711317249,
-    "take_profit": 4.3579425773655025,
-    "timestamp": "2026-12-16T07:30:04.015300+00:00",
-    "checked": true,
-    "outcome": "richtig",
-    "change_pct": 2.02,
-    "best_favorable_pct": 2.02
-  },
-  {
-    "symbol": "XDC",
-    "kucoin_symbol": "XDC-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 0.02372,
-    "reasons": [
-      "Volumen-Spike (3.8x Durchschnitt)"
-    ],
-    "stop_loss": 0.023022531762196624,
-    "take_profit": 0.025114936475606756,
-    "timestamp": "2026-12-16T07:30:04.015306+00:00",
-    "checked": true,
-    "outcome": "neutral",
-    "change_pct": 0.0,
-    "best_favorable_pct": 0.0
-  },
-  {
-    "symbol": "CAKE",
-    "kucoin_symbol": "CAKE-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 1.368,
-    "reasons": [
-      "Double-Bottom-Formation erkannt"
-    ],
-    "stop_loss": 1.3277390435245346,
-    "take_profit": 1.4485219129509312,
-    "timestamp": "2026-12-16T07:30:04.015319+00:00",
-    "checked": true,
-    "outcome": "neutral",
-    "change_pct": 0.0,
-    "best_favorable_pct": 0.0
-  },
-  {
-    "symbol": "ZRO",
-    "kucoin_symbol": "ZRO-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 0.6165,
-    "reasons": [
-      "MACD Bullish Crossover"
-    ],
-    "stop_loss": 0.5795103037390502,
-    "take_profit": 0.6904793925218998,
-    "timestamp": "2026-12-16T07:30:04.015326+00:00",
-    "checked": true,
-    "outcome": "richtig",
-    "change_pct": 5.89,
-    "best_favorable_pct": 5.89
-  },
-  {
-    "symbol": "KCS",
-    "kucoin_symbol": "KCS-USDT",
-    "direction": "long",
-    "tier": 3,
-    "price_at_signal": 2.909,
-    "reasons": [
-      "RSI \u00fcberverkauft (23.4)",
-      "Volumen-Spike (3.0x Durchschnitt)"
-    ],
-    "stop_loss": 2.6401094071200624,
-    "take_profit": 3.4467811857598742,
-    "timestamp": "2026-12-16T07:30:04.015332+00:00",
-    "checked": true,
-    "outcome": "neutral",
-    "change_pct": 0.07,
-    "best_favorable_pct": 0.07
-  },
-  {
-    "symbol": "STX",
-    "kucoin_symbol": "STX-USDT",
-    "direction": "long",
-    "tier": 2,
-    "price_at_signal": 0.1755,
-    "reasons": [
-      "RSI \u00fcberverkauft (28.3)",
-      "Preis unter unterem Bollinger Band"
-    ],
-    "stop_loss": 0.16769712380216756,
-    "take_profit": 0.19110575239566482,
-    "timestamp": "2026-12-16T07:30:05.228135+00:00",
-    "checked": true,
-    "outcome": "neutral",
-    "change_pct": 0.0,
-    "best_favorable_pct": 0.0
-  },
-  {
-    "symbol": "ADI",
-    "kucoin_symbol": "ADI-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 6.9023,
-    "reasons": [
-      "Preis unter unterem Bollinger Band"
-    ],
-    "stop_loss": 6.835387225029112,
-    "take_profit": 7.036125549941778,
-    "timestamp": "2026-12-16T07:30:06.434425+00:00",
-    "checked": true,
-    "outcome": "neutral",
-    "change_pct": 0.78,
-    "best_favorable_pct": 0.78
-  },
-  {
-    "symbol": "BSV",
-    "kucoin_symbol": "BSV-USDT",
-    "direction": "short",
-    "tier": 1,
-    "price_at_signal": 13.857,
-    "reasons": [
-      "MACD Bearish Crossover"
-    ],
-    "stop_loss": 14.402453782956982,
-    "take_profit": 12.766092434086033,
-    "timestamp": "2026-12-16T07:30:06.434447+00:00",
-    "checked": true,
-    "outcome": "richtig",
-    "change_pct": 2.53,
-    "best_favorable_pct": 2.53
-  },
-  {
-    "symbol": "TRUMP",
-    "kucoin_symbol": "TRUMP-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 0.809,
-    "reasons": [
-      "Volumen-Spike (3.7x Durchschnitt)"
-    ],
-    "stop_loss": 0.7633677272777181,
-    "take_profit": 0.900264545444564,
-    "timestamp": "2026-12-16T07:30:06.434455+00:00",
-    "checked": true,
-    "outcome": "neutral",
-    "change_pct": 0.0,
-    "best_favorable_pct": 0.0
-  },
-  {
-    "symbol": "AERO",
-    "kucoin_symbol": "AERO-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 0.3208,
-    "reasons": [
-      "Double-Bottom-Formation erkannt"
-    ],
-    "stop_loss": 0.3072079547711875,
-    "take_profit": 0.3479840904576249,
-    "timestamp": "2026-12-16T07:30:06.434462+00:00",
-    "checked": true,
-    "outcome": "richtig",
-    "change_pct": 1.37,
-    "best_favorable_pct": 1.37
-  },
-  {
-    "symbol": "SPX",
-    "kucoin_symbol": "SPX-USDT",
-    "direction": "short",
-    "tier": 1,
-    "price_at_signal": 0.2407,
-    "reasons": [
-      "Double-Top-Formation erkannt"
-    ],
-    "stop_loss": 0.2511812301032063,
-    "take_profit": 0.21973753979358734,
-    "timestamp": "2026-12-16T07:30:06.434469+00:00",
-    "checked": true,
-    "outcome": "richtig",
-    "change_pct": 3.95,
-    "best_favorable_pct": 3.95
-  },
-  {
-    "symbol": "FRAX",
-    "kucoin_symbol": "FRAX-USDT",
-    "direction": "short",
-    "tier": 2,
-    "price_at_signal": 0.3188,
-    "reasons": [
-      "RSI \u00fcberkauft (83.6)",
-      "Preis \u00fcber oberem Bollinger Band"
-    ],
-    "stop_loss": 0.3620812669153209,
-    "take_profit": 0.2322374661693582,
-    "timestamp": "2026-12-16T07:30:06.434476+00:00",
-    "checked": true,
-    "outcome": "richtig",
-    "change_pct": 13.21,
-    "best_favorable_pct": 13.21
-  },
-  {
-    "symbol": "STABLE",
-    "kucoin_symbol": "STABLE-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 0.011541,
-    "reasons": [
-      "RSI \u00fcberverkauft (29.2)"
-    ],
-    "stop_loss": 0.010886704639367518,
-    "take_profit": 0.01284959072126496,
-    "timestamp": "2026-12-16T07:30:07.639953+00:00",
-    "checked": true,
-    "outcome": "richtig",
-    "change_pct": 1.8,
-    "best_favorable_pct": 1.8
-  },
-  {
-    "symbol": "SEI",
-    "kucoin_symbol": "SEI-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 0.02895,
-    "reasons": [
-      "MACD Bullish Crossover"
-    ],
-    "stop_loss": 0.027912040986755655,
-    "take_profit": 0.031025918026488686,
-    "timestamp": "2026-12-16T07:30:07.639965+00:00",
-    "checked": true,
-    "outcome": "neutral",
-    "change_pct": 0.0,
-    "best_favorable_pct": 0.0
-  },
-  {
-    "symbol": "LUNC",
-    "kucoin_symbol": "LUNC-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 3.544e-05,
-    "reasons": [
-      "RSI \u00fcberverkauft (28.8)"
-    ],
-    "stop_loss": 3.4203405366050884e-05,
-    "take_profit": 3.791318926789822e-05,
-    "timestamp": "2026-12-16T07:30:07.639971+00:00",
-    "checked": true,
-    "outcome": "richtig",
-    "change_pct": 3.64,
-    "best_favorable_pct": 3.64
-  },
-  {
-    "symbol": "CAP",
-    "kucoin_symbol": "CAP-USDT",
-    "direction": "long",
-    "tier": 1,
-    "price_at_signal": 0.123844,
-    "reasons": [
-      "Double-Bottom-Formation erkannt"
-    ],
-    "stop_loss": 0.11524298769517682,
-    "take_profit": 0.14104602460964633,
-    "timestamp": "2026-12-16T07:30:07.639976+00:00",
-    "checked": true,
-    "outcome": "neutral",
-    "change_pct": 0.0,
-    "best_favorable_pct": 0.0
-  },
-  {
-    "symbol": "KAIA",
-    "kucoin_symbol": "KAIA-USDT",
-    "direction": "short",
-    "tier": 1,
-    "price_at_signal": 0.02896,
-    "reasons": [
-      "Preis \u00fcber oberem Bollinger Band"
-    ],
-    "stop_loss": 0.03075761000693634,
-    "take_profit": 0.025364779986127312,
-    "timestamp": "2026-12-16T07:30:07.639982+00:00",
-    "checked": true,
-    "outcome": "richtig",
-    "change_pct": 6.49,
-    "best_favorable_pct": 6.49
-  },
-  {
     "symbol": "BTC",
     "kucoin_symbol": "BTC-USDT",
     "direction": "long",
@@ -26303,7 +25735,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 7.48
+    "best_favorable_pct": 13.98
   },
   {
     "symbol": "XAUT",
@@ -26322,7 +25754,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.17
+    "best_favorable_pct": 0.72
   },
   {
     "symbol": "USDG",
@@ -26356,7 +25788,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.0
+    "best_favorable_pct": 0.41
   },
   {
     "symbol": "PIEVERSE",
@@ -26375,7 +25807,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 3.16
+    "best_favorable_pct": 5.6
   },
   {
     "symbol": "JST",
@@ -26444,7 +25876,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.5
+    "best_favorable_pct": 2.84
   },
   {
     "symbol": "LIT",
@@ -26479,7 +25911,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 2.39
+    "best_favorable_pct": 10.33
   },
   {
     "symbol": "FIL",
@@ -26496,7 +25928,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.21
+    "best_favorable_pct": 2.66
   },
   {
     "symbol": "FLR",
@@ -26650,7 +26082,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.0
+    "best_favorable_pct": 5.97
   },
   {
     "symbol": "BCH",
@@ -26684,7 +26116,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.0
+    "best_favorable_pct": 1.31
   },
   {
     "symbol": "QNT",
@@ -26735,7 +26167,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.08
+    "best_favorable_pct": 1.51
   },
   {
     "symbol": "RAIN",
@@ -26787,7 +26219,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.0
+    "best_favorable_pct": 0.78
   },
   {
     "symbol": "ALGO",
@@ -26821,7 +26253,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.0
+    "best_favorable_pct": 0.28
   },
   {
     "symbol": "WLD",
@@ -26873,7 +26305,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.0
+    "best_favorable_pct": 1.93
   },
   {
     "symbol": "POL",
@@ -26924,7 +26356,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.0
+    "best_favorable_pct": 11.08
   },
   {
     "symbol": "RAY",
@@ -26941,7 +26373,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.0
+    "best_favorable_pct": 0.4
   },
   {
     "symbol": "ZRO",
@@ -26958,7 +26390,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.0
+    "best_favorable_pct": 2.87
   },
   {
     "symbol": "STX",
@@ -26975,7 +26407,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.0
+    "best_favorable_pct": 1.15
   },
   {
     "symbol": "PYTH",
@@ -26992,7 +26424,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.0
+    "best_favorable_pct": 1.16
   },
   {
     "symbol": "SUN",
@@ -27043,7 +26475,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.0
+    "best_favorable_pct": 0.33
   },
   {
     "symbol": "SPX",
@@ -27060,7 +26492,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.0
+    "best_favorable_pct": 2.21
   },
   {
     "symbol": "XTZ",
@@ -27077,7 +26509,7 @@
     "checked": false,
     "outcome": null,
     "change_pct": null,
-    "best_favorable_pct": 0.0
+    "best_favorable_pct": 1.83
   },
   {
     "symbol": "SENT",
@@ -27091,6 +26523,645 @@
     "stop_loss": 0.02525950171742797,
     "take_profit": 0.02826099656514405,
     "timestamp": "2026-12-30T01:23:00.168982+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 3.43
+  },
+  {
+    "symbol": "ETH",
+    "kucoin_symbol": "ETH-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 1573.73,
+    "reasons": [
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 1537.426256834849,
+    "take_profit": 1646.3374863303022,
+    "timestamp": "2026-12-30T08:13:55.353976+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.02
+  },
+  {
+    "symbol": "SOL",
+    "kucoin_symbol": "SOL-USDT",
+    "direction": "long",
+    "tier": 2,
+    "price_at_signal": 60.12,
+    "reasons": [
+      "MACD Bullish Crossover",
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 58.765744257457584,
+    "take_profit": 62.82851148508483,
+    "timestamp": "2026-12-30T08:13:55.353997+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.05
+  },
+  {
+    "symbol": "TRX",
+    "kucoin_symbol": "TRX-USDT",
+    "direction": "short",
+    "tier": 1,
+    "price_at_signal": 0.2858,
+    "reasons": [
+      "MACD Bearish Crossover"
+    ],
+    "stop_loss": 0.2881715284253447,
+    "take_profit": 0.2810569431493105,
+    "timestamp": "2026-12-30T08:13:56.445583+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "ZEC",
+    "kucoin_symbol": "ZEC-USDT",
+    "direction": "short",
+    "tier": 2,
+    "price_at_signal": 945.736,
+    "reasons": [
+      "RSI \u00fcberkauft (79.1)",
+      "Preis \u00fcber oberem Bollinger Band"
+    ],
+    "stop_loss": 987.9844335552141,
+    "take_profit": 861.2391328895717,
+    "timestamp": "2026-12-30T08:13:56.445602+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.08
+  },
+  {
+    "symbol": "USDE",
+    "kucoin_symbol": "USDE-USDT",
+    "direction": "short",
+    "tier": 1,
+    "price_at_signal": 0.999,
+    "reasons": [
+      "MACD Bearish Crossover"
+    ],
+    "stop_loss": 0.999510002230266,
+    "take_profit": 0.9979799955394681,
+    "timestamp": "2026-12-30T08:13:57.486597+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "ADA",
+    "kucoin_symbol": "ADA-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 0.1241,
+    "reasons": [
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 0.12092368256781671,
+    "take_profit": 0.13045263486436656,
+    "timestamp": "2026-12-30T08:13:57.486614+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "CC",
+    "kucoin_symbol": "CC-USDT",
+    "direction": "short",
+    "tier": 1,
+    "price_at_signal": 0.09894,
+    "reasons": [
+      "Preis \u00fcber oberem Bollinger Band"
+    ],
+    "stop_loss": 0.10551611359609264,
+    "take_profit": 0.08578777280781473,
+    "timestamp": "2026-12-30T08:13:57.486626+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.85
+  },
+  {
+    "symbol": "LTC",
+    "kucoin_symbol": "LTC-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 39.55,
+    "reasons": [
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 38.51630160479707,
+    "take_profit": 41.61739679040585,
+    "timestamp": "2026-12-30T08:13:57.486636+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.23
+  },
+  {
+    "symbol": "AVAX",
+    "kucoin_symbol": "AVAX-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 5.561,
+    "reasons": [
+      "MACD Bullish Crossover"
+    ],
+    "stop_loss": 5.402629361509549,
+    "take_profit": 5.8777412769809025,
+    "timestamp": "2026-12-30T08:13:57.486647+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.07
+  },
+  {
+    "symbol": "TAO",
+    "kucoin_symbol": "TAO-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 166.0,
+    "reasons": [
+      "Preis unter unterem Bollinger Band"
+    ],
+    "stop_loss": 158.17175285674958,
+    "take_profit": 181.65649428650084,
+    "timestamp": "2026-12-30T08:13:57.486659+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.01
+  },
+  {
+    "symbol": "SHIB",
+    "kucoin_symbol": "SHIB-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 3.081e-06,
+    "reasons": [
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 3.0125689881913413e-06,
+    "take_profit": 3.2178620236173165e-06,
+    "timestamp": "2026-12-30T08:13:57.486670+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.1
+  },
+  {
+    "symbol": "VVV",
+    "kucoin_symbol": "VVV-USDT",
+    "direction": "short",
+    "tier": 1,
+    "price_at_signal": 36.24,
+    "reasons": [
+      "MACD Bearish Crossover"
+    ],
+    "stop_loss": 38.15063461710766,
+    "take_profit": 32.41873076578468,
+    "timestamp": "2026-12-30T08:13:57.486681+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "CRO",
+    "kucoin_symbol": "CRO-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 0.03156,
+    "reasons": [
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 0.030652282060511404,
+    "take_profit": 0.033375435878977185,
+    "timestamp": "2026-12-30T08:13:57.486693+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "PIEVERSE",
+    "kucoin_symbol": "PIEVERSE-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 4.6631,
+    "reasons": [
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 4.363973600943364,
+    "take_profit": 5.261352798113273,
+    "timestamp": "2026-12-30T08:13:57.486709+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "JST",
+    "kucoin_symbol": "JST-USDT",
+    "direction": "short",
+    "tier": 2,
+    "price_at_signal": 0.19217,
+    "reasons": [
+      "RSI \u00fcberkauft (86.2)",
+      "Preis \u00fcber oberem Bollinger Band"
+    ],
+    "stop_loss": 0.19657094317016385,
+    "take_profit": 0.18336811365967232,
+    "timestamp": "2026-12-30T08:13:57.486720+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "HTX",
+    "kucoin_symbol": "HTX-USDT",
+    "direction": "short",
+    "tier": 1,
+    "price_at_signal": 1.275e-06,
+    "reasons": [
+      "MACD Bearish Crossover"
+    ],
+    "stop_loss": 1.3129338432897026e-06,
+    "take_profit": 1.1991323134205952e-06,
+    "timestamp": "2026-12-30T08:13:58.527061+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "RAIN",
+    "kucoin_symbol": "RAIN-USDT",
+    "direction": "long",
+    "tier": 2,
+    "price_at_signal": 0.00138,
+    "reasons": [
+      "RSI \u00fcberverkauft (19.9)",
+      "Preis unter unterem Bollinger Band"
+    ],
+    "stop_loss": 0.0012074394633019446,
+    "take_profit": 0.0017251210733961106,
+    "timestamp": "2026-12-30T08:13:58.527075+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "ALGO",
+    "kucoin_symbol": "ALGO-USDT",
+    "direction": "short",
+    "tier": 2,
+    "price_at_signal": 0.1193,
+    "reasons": [
+      "Preis \u00fcber oberem Bollinger Band",
+      "Double-Top-Formation erkannt"
+    ],
+    "stop_loss": 0.12495298135182886,
+    "take_profit": 0.10799403729634229,
+    "timestamp": "2026-12-30T08:13:59.566588+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "SKY",
+    "kucoin_symbol": "SKY-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 0.04403,
+    "reasons": [
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 0.04266560288541744,
+    "take_profit": 0.04675879422916512,
+    "timestamp": "2026-12-30T08:14:00.605975+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "ASTER",
+    "kucoin_symbol": "ASTER-USDT",
+    "direction": "long",
+    "tier": 2,
+    "price_at_signal": 0.3909,
+    "reasons": [
+      "MACD Bullish Crossover",
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 0.3830039023936041,
+    "take_profit": 0.4066921952127919,
+    "timestamp": "2026-12-30T08:14:00.605993+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.08
+  },
+  {
+    "symbol": "NIGHT",
+    "kucoin_symbol": "NIGHT-USDT",
+    "direction": "short",
+    "tier": 2,
+    "price_at_signal": 0.04446,
+    "reasons": [
+      "RSI \u00fcberkauft (72.2)",
+      "Preis \u00fcber oberem Bollinger Band"
+    ],
+    "stop_loss": 0.04642285134527865,
+    "take_profit": 0.040534297309442704,
+    "timestamp": "2026-12-30T08:14:01.645732+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.09
+  },
+  {
+    "symbol": "ARB",
+    "kucoin_symbol": "ARB-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 0.096,
+    "reasons": [
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 0.09268557029113644,
+    "take_profit": 0.1026288594177271,
+    "timestamp": "2026-12-30T08:14:02.685631+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.1
+  },
+  {
+    "symbol": "JUP",
+    "kucoin_symbol": "JUP-USDT",
+    "direction": "long",
+    "tier": 2,
+    "price_at_signal": 0.1908,
+    "reasons": [
+      "MACD Bullish Crossover",
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 0.18432494924891385,
+    "take_profit": 0.20375010150217232,
+    "timestamp": "2026-12-30T08:14:02.685650+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "MNT",
+    "kucoin_symbol": "MNT-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 0.1848,
+    "reasons": [
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 0.1754271917879869,
+    "take_profit": 0.20354561642402613,
+    "timestamp": "2026-12-30T08:14:03.725171+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.11
+  },
+  {
+    "symbol": "RENDER",
+    "kucoin_symbol": "RENDER-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 0.999,
+    "reasons": [
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 0.9697554899557048,
+    "take_profit": 1.0574890200885905,
+    "timestamp": "2026-12-30T08:14:03.725188+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "XDC",
+    "kucoin_symbol": "XDC-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 0.0234,
+    "reasons": [
+      "RSI \u00fcberverkauft (29.6)"
+    ],
+    "stop_loss": 0.02312715535282383,
+    "take_profit": 0.023945689294352344,
+    "timestamp": "2026-12-30T08:14:03.725196+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "INJ",
+    "kucoin_symbol": "INJ-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 5.115,
+    "reasons": [
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 4.948691183786815,
+    "take_profit": 5.44761763242637,
+    "timestamp": "2026-12-30T08:14:03.725205+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.2
+  },
+  {
+    "symbol": "ATOM",
+    "kucoin_symbol": "ATOM-USDT",
+    "direction": "short",
+    "tier": 1,
+    "price_at_signal": 0.9127,
+    "reasons": [
+      "Double-Top-Formation erkannt"
+    ],
+    "stop_loss": 0.9473943649590364,
+    "take_profit": 0.843311270081927,
+    "timestamp": "2026-12-30T08:14:03.725215+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "TUSD",
+    "kucoin_symbol": "TUSD-USDT",
+    "direction": "short",
+    "tier": 1,
+    "price_at_signal": 0.9986,
+    "reasons": [
+      "Volumen-Spike (1.8x Durchschnitt)"
+    ],
+    "stop_loss": 0.9987216308910395,
+    "take_profit": 0.9983567382179211,
+    "timestamp": "2026-12-30T08:14:03.725224+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "DASH",
+    "kucoin_symbol": "DASH-USDT",
+    "direction": "short",
+    "tier": 2,
+    "price_at_signal": 32.35,
+    "reasons": [
+      "RSI \u00fcberkauft (71.6)",
+      "Preis \u00fcber oberem Bollinger Band"
+    ],
+    "stop_loss": 33.81160730100861,
+    "take_profit": 29.426785397982794,
+    "timestamp": "2026-12-30T08:14:03.725233+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.31
+  },
+  {
+    "symbol": "VET",
+    "kucoin_symbol": "VET-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 0.004161,
+    "reasons": [
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 0.00403777089547953,
+    "take_profit": 0.004407458209040939,
+    "timestamp": "2026-12-30T08:14:04.764597+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.22
+  },
+  {
+    "symbol": "APT",
+    "kucoin_symbol": "APT-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 0.333,
+    "reasons": [
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 0.3222223492987112,
+    "take_profit": 0.3545553014025777,
+    "timestamp": "2026-12-30T08:14:04.764625+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "STABLE",
+    "kucoin_symbol": "STABLE-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 0.01222,
+    "reasons": [
+      "MACD Bullish Crossover"
+    ],
+    "stop_loss": 0.01181273404408011,
+    "take_profit": 0.01303453191183978,
+    "timestamp": "2026-12-30T08:14:04.764644+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.23
+  },
+  {
+    "symbol": "FRAX",
+    "kucoin_symbol": "FRAX-USDT",
+    "direction": "short",
+    "tier": 1,
+    "price_at_signal": 0.2702,
+    "reasons": [
+      "EMA20 kreuzt EMA50 von oben"
+    ],
+    "stop_loss": 0.328651945662384,
+    "take_profit": 0.15329610867523197,
+    "timestamp": "2026-12-30T08:14:04.764655+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "CRV",
+    "kucoin_symbol": "CRV-USDT",
+    "direction": "long",
+    "tier": 1,
+    "price_at_signal": 0.1346,
+    "reasons": [
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 0.1297056749929764,
+    "take_profit": 0.14438865001404722,
+    "timestamp": "2026-12-30T08:14:04.764665+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.0
+  },
+  {
+    "symbol": "PENGU",
+    "kucoin_symbol": "PENGU-USDT",
+    "direction": "short",
+    "tier": 1,
+    "price_at_signal": 0.003679,
+    "reasons": [
+      "Preis \u00fcber oberem Bollinger Band"
+    ],
+    "stop_loss": 0.0038566933411071885,
+    "take_profit": 0.003323613317785623,
+    "timestamp": "2026-12-30T08:14:04.764674+00:00",
+    "checked": false,
+    "outcome": null,
+    "change_pct": null,
+    "best_favorable_pct": 0.52
+  },
+  {
+    "symbol": "XTZ",
+    "kucoin_symbol": "XTZ-USDT",
+    "direction": "long",
+    "tier": 2,
+    "price_at_signal": 0.1783,
+    "reasons": [
+      "MACD Bullish Crossover",
+      "Double-Bottom-Formation erkannt"
+    ],
+    "stop_loss": 0.17230634918160534,
+    "take_profit": 0.19028730163678925,
+    "timestamp": "2026-12-30T08:14:04.764684+00:00",
     "checked": false,
     "outcome": null,
     "change_pct": null,
